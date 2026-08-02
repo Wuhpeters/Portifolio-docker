@@ -4,10 +4,10 @@ import './App.css';
 const projects = [
   {
     number: '01',
-    title: 'Portfolio Pessoal',
+    title: 'Sistema Inteligente de Monitoramento Hidro Meteorológico',
     description:
-      'Website criado para apresentar minha trajetória, habilidades e projetos com uma interface mais limpa e responsiva.',
-    link: 'https://github.com/Wuhpeters?tab=repositories',
+      'Uma aplicação Back-end que consulta apis de geolocalização e previsão de tempo em tempo real, histórico pluviometrico, estações hidrologicas em tempo real e cruza essas informações para fornecer um índice de risco de enchentes para uma determinada região.',
+    link: 'https://github.com/Wuhpeters/SIMHM',
   },
   {
     number: '02',
