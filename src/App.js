@@ -8,13 +8,14 @@ const projects = [
     description:
       'Uma aplicação Back-end que consulta apis de geolocalização e previsão de tempo em tempo real, histórico pluviometrico, estações hidrologicas em tempo real e cruza essas informações para fornecer um índice de risco de enchentes para uma determinada região.',
     link: 'https://github.com/Wuhpeters/SIMHM',
+    image: '/img/SIMHM_port.png',
   },
   {
     number: '02',
-    title: 'Crescer lvl 1 - CWI',
+    title: 'Portifólio Pessoal',
     description:
-      'Atividades práticas, jogos e exercícios com foco em lógica, colaboração e contato com front-end e back-end.',
-    link: 'https://github.com/Wuhpeters?tab=repositories',
+      'Meu portfólio pessoal, onde apresento meus projetos e habilidades como desenvolvedor.',
+    link: 'https://github.com/Wuhpeters/Portifolio-docker',
   },
 ];
 
@@ -52,6 +53,7 @@ function App() {
                     rel="noopener noreferrer"
                     aria-label={`${project.title}`}
                   >
+                    {project.image && <img src={project.image} alt={project.title} />}
                   </a>
                   <div className="project-copy">
                     <h5 className="project-title">{project.title}</h5>
